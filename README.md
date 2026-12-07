@@ -4,7 +4,7 @@
 
 Category: Automotive & Mobility, QNX Global Hackathon (https://qnx.devpost.com/). Licence: Apache-2.0.
 
-Demo video: https://youtu.be/6GF49Kf9rq8 (2:57). Demo GIF / screenshot of the dashboard: _placeholder, to be added with the video (none committed yet)_.
+Demo video: https://youtu.be/6GF49Kf9rq8 (2:57).
 
 ## What is new here, and what is not
 
